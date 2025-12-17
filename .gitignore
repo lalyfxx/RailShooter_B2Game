@@ -72,3 +72,8 @@ Plugins/**/Intermediate/*
 
 # Cache files for the editor to use
 DerivedDataCache/*
+Content/Input/Actions/IA_Move.uasset
+Content/Input/IMC_Default.uasset
+Content/RailShooter/BP_RailShooterCharacter_Child.uasset
+Content/RailShooter/BP_Target.uasset
+Content/RailShooter/Lvl_RailShooter.umap
